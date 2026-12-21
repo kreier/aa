@@ -2,7 +2,7 @@
 
 ![GitHub Release](https://img.shields.io/github/v/release/kreier/aa)
 ![GitHub License](https://img.shields.io/github/license/kreier/aa)
-[![pages-build-deployment](https://github.com/kreier/aa/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/kreier/aa/actions/workflows/pages/pages-build-deployment)
+[![Deploy GitHub Pages](https://github.com/kreier/aa/actions/workflows/pages.yml/badge.svg)](https://github.com/kreier/aa/actions/workflows/pages.yml)
 
 Reference documents are hosted at [https://github.com/ssis-aa](https://github.com/ssis-aa). This course at SSIS was created by Evan Weinberg [@emwdx](https://github.com/emwdx).
 
